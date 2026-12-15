@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "Damage-Specific Sparse Adaptation after Targeted Activation Ablation in Language Models"
+authors:
+  - family-names: Bafna
+    given-names: Yash
+version: 0.1.0
+type: software
