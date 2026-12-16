@@ -1,6 +1,6 @@
 # Release checklist
 
-The [15 December 2026 snapshot](https://github.com/yashbafna/sparse-activation-recovery-updated/tree/968d0ad23f9b515581bb9e510401e55c646b5e90) includes source code, aggregate results, validation reports and an [MIT license](LICENSE). It excludes raw result archives, checkpoints and manuscript sources. This checklist records items to verify before a tagged release or further distribution.
+The [16 December 2026 snapshot](https://github.com/yashbafna/sparse-activation-recovery/tree/89356a94656aee8b21981b8467681ce0ad8d32e6) includes source code, aggregate results, validation reports and an [MIT license](LICENSE). It excludes raw result archives, checkpoints and manuscript sources. This checklist records items to verify before a tagged release or further distribution.
 
 - [ ] Confirm authorship, ownership and any applicable institutional or employer requirements.
 - [ ] Review upstream license terms, attributions and permissions for any additional files.

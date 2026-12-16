@@ -20,7 +20,7 @@ Recovery is the pooled reduction in excess negative log-likelihood on 256 filter
 
 [Reproduce both comparisons](REPRODUCIBILITY.md) from the tables in [analysis/](analysis/) using Python's standard library. Reaggregating per-example losses or inspecting adapter tensors requires separate archives. The manuscript and its additional analysis scripts are maintained separately.
 
-The [recorded implementation](code/recorded/) includes the original and follow-up runners, protocol, revision locks and notebook. [CITATION.cff](CITATION.cff) identifies the software. The experimental sources referenced here are from the [15 December 2026 snapshot](https://github.com/yashbafna/sparse-activation-recovery-updated/tree/968d0ad23f9b515581bb9e510401e55c646b5e90).
+The [recorded implementation](code/recorded/) includes the original and follow-up runners, protocol, revision locks and notebook. [CITATION.cff](CITATION.cff) identifies the software. The experimental sources referenced here are from the [16 December 2026 snapshot](https://github.com/yashbafna/sparse-activation-recovery/tree/89356a94656aee8b21981b8467681ce0ad8d32e6).
 
 ## Availability
 

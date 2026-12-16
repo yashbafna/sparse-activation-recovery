@@ -1,6 +1,6 @@
 # Reproducing the activation ablation study
 
-The experimental source snapshot is `968d0ad23f9b515581bb9e510401e55c646b5e90` from 15 December 2026. Commands run from the repository root. Manuscript sources and additional preprint analyses are separate.
+The experimental source snapshot is `89356a94656aee8b21981b8467681ce0ad8d32e6` from 16 December 2026. Commands run from the repository root. Manuscript sources and additional preprint analyses are separate.
 
 ## Compute the two comparisons from included tables
 
