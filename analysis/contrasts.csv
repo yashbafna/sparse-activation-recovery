@@ -1,0 +1,191 @@
+model,seed,lesion,contrast,value
+gpt2,101,A,ordinary vs random,0.09899339910221361
+gpt2,101,A,ordinary vs DGR,0.0107547303089639
+gpt2,101,A,ordinary matching,0.009892611304430865
+gpt2,101,A,DGR matching,0.012829187988355528
+gpt2,101,A,blimp ordinary vs damaged,-0.03171641791044777
+gpt2,101,A,lambada ordinary vs damaged,0.046875
+gpt2,101,A,damaged transfer interaction,0.13374377421723516
+gpt2,101,A,dgr transfer interaction,0.13300843648887106
+gpt2,101,A,targeted vs random damage,0.2426266691315675
+gpt2,101,A,targeted vs random absolute recovery,0.05338005328354134
+gpt2,101,A,random lesion ordinary vs random support,0.049079753179026575
+gpt2,101,B,ordinary vs random,0.2007112363242003
+gpt2,101,B,ordinary vs DGR,0.019763858663947254
+gpt2,101,B,ordinary matching,0.028566762094707876
+gpt2,101,B,DGR matching,0.02264267736336567
+gpt2,101,B,blimp ordinary vs damaged,0.011194029850746245
+gpt2,101,B,lambada ordinary vs damaged,0.109375
+gpt2,101,B,damaged transfer interaction,0.2988625102312614
+gpt2,101,B,dgr transfer interaction,0.3007966482082809
+gpt2,101,B,targeted vs random damage,0.37808944645912135
+gpt2,101,B,targeted vs random absolute recovery,0.10698601139265396
+gpt2,101,B,random lesion ordinary vs random support,0.09962904849665533
+gpt2,102,A,ordinary vs random,0.2099101839838804
+gpt2,102,A,ordinary vs DGR,0.0027720195948344184
+gpt2,102,A,ordinary matching,0.023106220254733856
+gpt2,102,A,DGR matching,0.03187737406325297
+gpt2,102,A,blimp ordinary vs damaged,0.016791044776119368
+gpt2,102,A,lambada ordinary vs damaged,0.03125
+gpt2,102,A,damaged transfer interaction,0.2806294914545533
+gpt2,102,A,dgr transfer interaction,0.29801697203802524
+gpt2,102,A,targeted vs random damage,0.5778094769695761
+gpt2,102,A,targeted vs random absolute recovery,0.17785777647313683
+gpt2,102,A,random lesion ordinary vs random support,0.04604244739866781
+gpt2,102,B,ordinary vs random,0.1763419611350523
+gpt2,102,B,ordinary vs DGR,0.00683174086437166
+gpt2,102,B,ordinary matching,0.021540985763512488
+gpt2,102,B,DGR matching,0.0330029499325768
+gpt2,102,B,blimp ordinary vs damaged,0.01492537313432829
+gpt2,102,B,lambada ordinary vs damaged,0.0625
+gpt2,102,B,damaged transfer interaction,0.2510148988016119
+gpt2,102,B,dgr transfer interaction,0.25271598150454855
+gpt2,102,B,targeted vs random damage,0.4638592595843192
+gpt2,102,B,targeted vs random absolute recovery,0.139631337205667
+gpt2,102,B,random lesion ordinary vs random support,0.04659617812198036
+gpt2,103,A,ordinary vs random,0.2233576109133999
+gpt2,103,A,ordinary vs DGR,0.0054373136609422446
+gpt2,103,A,ordinary matching,0.016891323436389882
+gpt2,103,A,DGR matching,0.016597648451896596
+gpt2,103,A,blimp ordinary vs damaged,0.02425373134328357
+gpt2,103,A,lambada ordinary vs damaged,0.1015625
+gpt2,103,A,damaged transfer interaction,0.31811373520834696
+gpt2,103,A,dgr transfer interaction,0.31121070074507884
+gpt2,103,A,targeted vs random damage,0.3822304299188186
+gpt2,103,A,targeted vs random absolute recovery,0.17838702401013506
+gpt2,103,A,random lesion ordinary vs random support,0.053429577333042655
+gpt2,103,B,ordinary vs random,0.2061127832929781
+gpt2,103,B,ordinary vs DGR,0.017209191287179237
+gpt2,103,B,ordinary matching,0.052765075580493814
+gpt2,103,B,DGR matching,0.02787880417170019
+gpt2,103,B,blimp ordinary vs damaged,0.01492537313432829
+gpt2,103,B,lambada ordinary vs damaged,0.0859375
+gpt2,103,B,damaged transfer interaction,0.3063026660197492
+gpt2,103,B,dgr transfer interaction,0.2947060526442469
+gpt2,103,B,targeted vs random damage,0.6041757956183811
+gpt2,103,B,targeted vs random absolute recovery,0.1757138779473837
+gpt2,103,B,random lesion ordinary vs random support,0.04279089676953074
+gpt2,104,A,ordinary vs random,0.1021894988420069
+gpt2,104,A,ordinary vs DGR,0.008308977459806854
+gpt2,104,A,ordinary matching,0.018615214889114107
+gpt2,104,A,DGR matching,0.010093907583550887
+gpt2,104,A,blimp ordinary vs damaged,-0.009328358208955168
+gpt2,104,A,lambada ordinary vs damaged,0.0625
+gpt2,104,A,damaged transfer interaction,0.15116910301789632
+gpt2,104,A,dgr transfer interaction,0.15216155134196363
+gpt2,104,A,targeted vs random damage,0.20919444976919133
+gpt2,104,A,targeted vs random absolute recovery,0.03318061688022489
+gpt2,104,A,random lesion ordinary vs random support,0.07055691016882193
+gpt2,104,B,ordinary vs random,0.1489426378535983
+gpt2,104,B,ordinary vs DGR,0.003980338309848008
+gpt2,104,B,ordinary matching,0.03374004692058907
+gpt2,104,B,DGR matching,0.024501042284016172
+gpt2,104,B,blimp ordinary vs damaged,0.0
+gpt2,104,B,lambada ordinary vs damaged,0.125
+gpt2,104,B,damaged transfer interaction,0.2366171108124
+gpt2,104,B,dgr transfer interaction,0.22845885911796238
+gpt2,104,B,targeted vs random damage,0.3452572703068615
+gpt2,104,B,targeted vs random absolute recovery,0.07129666377636967
+gpt2,104,B,random lesion ordinary vs random support,0.08347824996460851
+gpt2,105,A,ordinary vs random,0.14827165814523902
+gpt2,105,A,ordinary vs DGR,0.00798028364814174
+gpt2,105,A,ordinary matching,0.011299341609495528
+gpt2,105,A,DGR matching,0.011016462124536108
+gpt2,105,A,blimp ordinary vs damaged,0.018656716417910446
+gpt2,105,A,lambada ordinary vs damaged,0.0703125
+gpt2,105,A,damaged transfer interaction,0.19135804680114266
+gpt2,105,A,dgr transfer interaction,0.1958420045838598
+gpt2,105,A,targeted vs random damage,0.28296326981715536
+gpt2,105,A,targeted vs random absolute recovery,0.11011486123762193
+gpt2,105,A,random lesion ordinary vs random support,0.04312847537353859
+gpt2,105,B,ordinary vs random,0.24391627409339023
+gpt2,105,B,ordinary vs DGR,0.005237481400773625
+gpt2,105,B,ordinary matching,0.04910978228219953
+gpt2,105,B,DGR matching,0.02116983797977845
+gpt2,105,B,blimp ordinary vs damaged,0.018656716417910446
+gpt2,105,B,lambada ordinary vs damaged,0.0625
+gpt2,105,B,damaged transfer interaction,0.35290337241545355
+gpt2,105,B,dgr transfer interaction,0.376229874800698
+gpt2,105,B,targeted vs random damage,0.5287805765794005
+gpt2,105,B,targeted vs random absolute recovery,0.1950977623023329
+gpt2,105,B,random lesion ordinary vs random support,0.05861659053893087
+gemma,101,A,ordinary vs random,2.1996567896047
+gemma,101,A,ordinary vs DGR,0.042786333942578025
+gemma,101,A,ordinary matching,0.5649580910941152
+gemma,101,A,DGR matching,0.5802516604585373
+gemma,101,A,blimp ordinary vs damaged,0.03171641791044777
+gemma,101,A,lambada ordinary vs damaged,0.046875
+gemma,101,A,damaged transfer interaction,2.505927651700138
+gemma,101,A,dgr transfer interaction,2.5550072587837134
+gemma,101,B,ordinary vs random,3.1666548873308225
+gemma,101,B,ordinary vs DGR,0.057275421598552256
+gemma,101,B,ordinary matching,-0.12915697863601672
+gemma,101,B,DGR matching,-0.19280279388781985
+gemma,101,B,blimp ordinary vs damaged,0.054104477611940316
+gemma,101,B,lambada ordinary vs damaged,0.0
+gemma,101,B,damaged transfer interaction,3.370309509190145
+gemma,101,B,dgr transfer interaction,3.3675991557695957
+gemma,102,A,ordinary vs random,6.30456136391674
+gemma,102,A,ordinary vs DGR,0.18652417868530158
+gemma,102,A,ordinary matching,0.10483974936150453
+gemma,102,A,DGR matching,-0.11058635065630718
+gemma,102,A,blimp ordinary vs damaged,0.018656716417910446
+gemma,102,A,lambada ordinary vs damaged,0.03125
+gemma,102,A,damaged transfer interaction,7.5411351100200195
+gemma,102,A,dgr transfer interaction,6.970849448239861
+gemma,102,B,ordinary vs random,4.833021194104067
+gemma,102,B,ordinary vs DGR,-0.052573376109511294
+gemma,102,B,ordinary matching,0.25691467617599617
+gemma,102,B,DGR matching,0.3210079311877463
+gemma,102,B,blimp ordinary vs damaged,0.016791044776119368
+gemma,102,B,lambada ordinary vs damaged,0.1171875
+gemma,102,B,damaged transfer interaction,5.539959986839019
+gemma,102,B,dgr transfer interaction,5.7840384503717726
+gemma,103,A,ordinary vs random,10.113332062824254
+gemma,103,A,ordinary vs DGR,-0.011013793309491149
+gemma,103,A,ordinary matching,2.3841284994809673
+gemma,103,A,DGR matching,3.4127246178404977
+gemma,103,A,blimp ordinary vs damaged,-0.057835820895522416
+gemma,103,A,lambada ordinary vs damaged,0.0
+gemma,103,A,damaged transfer interaction,10.864299951972647
+gemma,103,A,dgr transfer interaction,10.932723702912643
+gemma,103,B,ordinary vs random,3.1410001732847634
+gemma,103,B,ordinary vs DGR,0.10480011138925072
+gemma,103,B,ordinary matching,0.5809965884730222
+gemma,103,B,DGR matching,0.41191385376914
+gemma,103,B,blimp ordinary vs damaged,0.042910447761194126
+gemma,103,B,lambada ordinary vs damaged,0.03125
+gemma,103,B,damaged transfer interaction,4.231714714736524
+gemma,103,B,dgr transfer interaction,3.7636459130773625
+gemma,104,A,ordinary vs random,3.5891412148781354
+gemma,104,A,ordinary vs DGR,-0.06579155033206252
+gemma,104,A,ordinary matching,-0.07157005892742863
+gemma,104,A,DGR matching,0.017751150439485386
+gemma,104,A,blimp ordinary vs damaged,0.07089552238805968
+gemma,104,A,lambada ordinary vs damaged,0.015625
+gemma,104,A,damaged transfer interaction,4.696984844297459
+gemma,104,A,dgr transfer interaction,4.91312108884873
+gemma,104,B,ordinary vs random,2.208355625662076
+gemma,104,B,ordinary vs DGR,0.0379647146456934
+gemma,104,B,ordinary matching,0.22329005153911918
+gemma,104,B,DGR matching,0.24369648060803506
+gemma,104,B,blimp ordinary vs damaged,0.003731343283582045
+gemma,104,B,lambada ordinary vs damaged,0.015625
+gemma,104,B,damaged transfer interaction,2.7679453564297622
+gemma,104,B,dgr transfer interaction,2.650290393766899
+gemma,105,A,ordinary vs random,2.9131248303509194
+gemma,105,A,ordinary vs DGR,0.02598011800948896
+gemma,105,A,ordinary matching,0.1532661292203672
+gemma,105,A,DGR matching,0.2627559057608462
+gemma,105,A,blimp ordinary vs damaged,0.06343283582089554
+gemma,105,A,lambada ordinary vs damaged,0.03125
+gemma,105,A,damaged transfer interaction,4.053111590631761
+gemma,105,A,dgr transfer interaction,4.028433637552598
+gemma,105,B,ordinary vs random,2.6070420715778937
+gemma,105,B,ordinary vs DGR,0.015490163769833032
+gemma,105,B,ordinary matching,0.2638126956656528
+gemma,105,B,DGR matching,0.22816581460392005
+gemma,105,B,blimp ordinary vs damaged,-0.016791044776119368
+gemma,105,B,lambada ordinary vs damaged,0.03125
+gemma,105,B,damaged transfer interaction,2.7982851795174044
+gemma,105,B,dgr transfer interaction,2.758607300429608

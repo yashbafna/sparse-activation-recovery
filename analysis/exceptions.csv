@@ -1,0 +1,15 @@
+model,seed,lesion,contrast,value
+gpt2,101,A,blimp ordinary vs damaged,-0.03171641791044777
+gpt2,104,A,blimp ordinary vs damaged,-0.009328358208955168
+gpt2,104,B,blimp ordinary vs damaged,0.0
+gemma,101,B,ordinary matching,-0.12915697863601672
+gemma,101,B,DGR matching,-0.19280279388781985
+gemma,101,B,lambada ordinary vs damaged,0.0
+gemma,102,A,DGR matching,-0.11058635065630718
+gemma,102,B,ordinary vs DGR,-0.052573376109511294
+gemma,103,A,ordinary vs DGR,-0.011013793309491149
+gemma,103,A,blimp ordinary vs damaged,-0.057835820895522416
+gemma,103,A,lambada ordinary vs damaged,0.0
+gemma,104,A,ordinary vs DGR,-0.06579155033206252
+gemma,104,A,ordinary matching,-0.07157005892742863
+gemma,105,B,blimp ordinary vs damaged,-0.016791044776119368

@@ -1,0 +1,287 @@
+{
+  "info": {
+    "data_hashes": {
+      "cal": "4d1fd584dcfd485308f24a6147614b3545cb7c9bd7f8b5217025f5a57e236c90",
+      "train": "e9655f36adda3fe1d371975198c9fb92d09271278218b7ce4d522ac92e6b7472",
+      "primary": "bab8447ac180b41e8dd926322d165c48892eef2ec397a678e71f23516bbd0382",
+      "blimp": "eeb0b5ea71d47f2ed248ae85018269b373b7c51075a4f0dd73468236c0e6cdbb",
+      "lambada": "9e22a1f2b87dfc231b1e5cfafaa37ca7f1f93431d3b1c29da9ee982afa66ae44"
+    },
+    "batch_hash": "9127c36870e3e0bccebdb9352d238f27a0a60fab7de8b4054e77c7fb189ef811",
+    "lesion_hashes": {
+      "A": "b9d59f849debaf9a87d5b50fc81befb44209815f2bd078a9dd05c31bee1d6492",
+      "B": "fb06d23f9f53db863b21d9da7ee26b6b4bf7d79ed1b6d2d11e1837b231243039"
+    },
+    "provenance": {
+      "kind": "pretrained",
+      "stage": "confirm",
+      "model": "openai-community/gpt2",
+      "model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "dataset_revisions": {
+        "wiki": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "blimp": "877fba0801ffb7cbd8c39c1ff314a46f053f6036",
+        "lambada": "900124bf3b8235c6daf21033af9948b3f07346c4"
+      },
+      "stimuli_hash": "6370e1d1ab785b1256cb8a883e9eee31f7da6b47282a940172d7ad7b4bd2e3f0",
+      "localizer_commit": "ff6d4f9205b9e5ea0bf3adf894ce529367dede0a",
+      "source_hashes": {
+        "confirm_recovery.py": "0b4752dced01f819e145ae8d1b2dcff5e842d48eb88b87e1b0fb8009a9d1f03f",
+        "confirm_lm.py": "5fcca4d25e9f2db2a8dfdb97f32318ee96af7e7a2dd99052872ddc4e87ef01e1",
+        "gpt2_experiment.py": "ffd42aa40bd4538933be09a6b7edcd0fdca4564be619f1905605069c3b6e4b25"
+      },
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.1",
+      "datasets": "3.6.0",
+      "device": "cuda",
+      "gpu": "Tesla T4",
+      "python": "3.13.18",
+      "fraction": 0.01,
+      "lesion_method": "sampled disjoint A/B from top 4x layer-wise Welch pool; seed+90173",
+      "blimp_configs": [
+        "adjunct_island",
+        "anaphor_gender_agreement",
+        "anaphor_number_agreement",
+        "animate_subject_passive",
+        "animate_subject_trans",
+        "causative",
+        "complex_NP_island",
+        "coordinate_structure_constraint_complex_left_branch",
+        "coordinate_structure_constraint_object_extraction",
+        "determiner_noun_agreement_1",
+        "determiner_noun_agreement_2",
+        "determiner_noun_agreement_irregular_1",
+        "determiner_noun_agreement_irregular_2",
+        "determiner_noun_agreement_with_adj_2",
+        "determiner_noun_agreement_with_adj_irregular_1",
+        "determiner_noun_agreement_with_adj_irregular_2",
+        "determiner_noun_agreement_with_adjective_1",
+        "distractor_agreement_relational_noun",
+        "distractor_agreement_relative_clause",
+        "drop_argument",
+        "ellipsis_n_bar_1",
+        "ellipsis_n_bar_2",
+        "existential_there_object_raising",
+        "existential_there_quantifiers_1",
+        "existential_there_quantifiers_2",
+        "existential_there_subject_raising",
+        "expletive_it_object_raising",
+        "inchoative",
+        "intransitive",
+        "irregular_past_participle_adjectives",
+        "irregular_past_participle_verbs",
+        "irregular_plural_subject_verb_agreement_1",
+        "irregular_plural_subject_verb_agreement_2",
+        "left_branch_island_echo_question",
+        "left_branch_island_simple_question",
+        "matrix_question_npi_licensor_present",
+        "npi_present_1",
+        "npi_present_2",
+        "only_npi_licensor_present",
+        "only_npi_scope",
+        "passive_1",
+        "passive_2",
+        "principle_A_c_command",
+        "principle_A_case_1",
+        "principle_A_case_2",
+        "principle_A_domain_1",
+        "principle_A_domain_2",
+        "principle_A_domain_3",
+        "principle_A_reconstruction",
+        "regular_plural_subject_verb_agreement_1",
+        "regular_plural_subject_verb_agreement_2",
+        "sentential_negation_npi_licensor_present",
+        "sentential_negation_npi_scope",
+        "sentential_subject_island",
+        "superlative_quantifiers_1",
+        "superlative_quantifiers_2",
+        "tough_vs_raising_1",
+        "tough_vs_raising_2",
+        "transitive",
+        "wh_island",
+        "wh_questions_object_gap",
+        "wh_questions_subject_gap",
+        "wh_questions_subject_gap_long_distance",
+        "wh_vs_that_no_gap",
+        "wh_vs_that_no_gap_long_distance",
+        "wh_vs_that_with_gap",
+        "wh_vs_that_with_gap_long_distance"
+      ],
+      "architecture": "gpt2",
+      "layers": 12,
+      "hidden_width": 768,
+      "weight_dtype": "torch.float32",
+      "prefix_token_id": 50256,
+      "prefix_policy": "EOS prefix, same as GPT-2 protocol"
+    },
+    "backbone_sha256": "006cc9de77a34c6b2aba4ec4aafa384ceb89858318cdd1f32b2d93a6d07545a9",
+    "model_config": {
+      "vocab_size": 50257,
+      "n_positions": 1024,
+      "n_embd": 768,
+      "n_layer": 12,
+      "n_head": 12,
+      "n_inner": null,
+      "activation_function": "gelu_new",
+      "resid_pdrop": 0.1,
+      "embd_pdrop": 0.1,
+      "attn_pdrop": 0.1,
+      "layer_norm_epsilon": 1e-05,
+      "initializer_range": 0.02,
+      "summary_type": "cls_index",
+      "summary_use_proj": true,
+      "summary_activation": null,
+      "summary_first_dropout": 0.1,
+      "summary_proj_to_labels": true,
+      "scale_attn_weights": true,
+      "use_cache": false,
+      "scale_attn_by_inverse_layer_idx": false,
+      "reorder_and_upcast_attn": false,
+      "bos_token_id": 50256,
+      "eos_token_id": 50256,
+      "return_dict": true,
+      "output_hidden_states": false,
+      "torchscript": false,
+      "dtype": "float32",
+      "pruned_heads": {},
+      "tie_word_embeddings": true,
+      "chunk_size_feed_forward": 0,
+      "is_encoder_decoder": false,
+      "is_decoder": false,
+      "cross_attention_hidden_size": null,
+      "add_cross_attention": false,
+      "tie_encoder_decoder": false,
+      "architectures": [
+        "GPT2LMHeadModel"
+      ],
+      "finetuning_task": null,
+      "id2label": {
+        "0": "LABEL_0",
+        "1": "LABEL_1"
+      },
+      "label2id": {
+        "LABEL_0": 0,
+        "LABEL_1": 1
+      },
+      "task_specific_params": {
+        "text-generation": {
+          "do_sample": true,
+          "max_length": 50
+        }
+      },
+      "problem_type": null,
+      "tokenizer_class": null,
+      "prefix": null,
+      "pad_token_id": null,
+      "sep_token_id": null,
+      "decoder_start_token_id": null,
+      "max_length": 20,
+      "min_length": 0,
+      "do_sample": false,
+      "early_stopping": false,
+      "num_beams": 1,
+      "temperature": 1.0,
+      "top_k": 50,
+      "top_p": 1.0,
+      "typical_p": 1.0,
+      "repetition_penalty": 1.0,
+      "length_penalty": 1.0,
+      "no_repeat_ngram_size": 0,
+      "encoder_no_repeat_ngram_size": 0,
+      "bad_words_ids": null,
+      "num_return_sequences": 1,
+      "output_scores": false,
+      "return_dict_in_generate": false,
+      "forced_bos_token_id": null,
+      "forced_eos_token_id": null,
+      "remove_invalid_values": false,
+      "exponential_decay_length_penalty": null,
+      "suppress_tokens": null,
+      "begin_suppress_tokens": null,
+      "num_beam_groups": 1,
+      "diversity_penalty": 0.0,
+      "_name_or_path": "openai-community/gpt2",
+      "transformers_version": "4.57.1",
+      "model_type": "gpt2",
+      "n_ctx": 1024,
+      "tf_legacy_loss": false,
+      "use_bfloat16": false,
+      "output_attentions": false
+    },
+    "tokenizer": {
+      "class": "GPT2TokenizerFast",
+      "bos": 50256,
+      "eos": 50256,
+      "pad": null
+    },
+    "source_sha256": {
+      "audit.py": "2e28321eb86d680e27ab2ed439b402366ccb322bd82e156fd6c0c5106c673b02",
+      "confirm_lm.py": "5fcca4d25e9f2db2a8dfdb97f32318ee96af7e7a2dd99052872ddc4e87ef01e1",
+      "confirm_recovery.py": "0b4752dced01f819e145ae8d1b2dcff5e842d48eb88b87e1b0fb8009a9d1f03f",
+      "gpt2_experiment.py": "ffd42aa40bd4538933be09a6b7edcd0fdca4564be619f1905605069c3b6e4b25",
+      "make_figures.py": "31b6d3f4535b0813341f60c102dea3020865645c035f2da667795805f2a16b26",
+      "summarize.py": "8886c8b9330d086dbb02cd3543107d785ae0e7376c607514d21fe59e6016894a",
+      "test_offline.py": "0998cac1e5c50da7ba94853c0b9ea375db062981887e293350b0176ac3d62588",
+      "final_v1.py": "c08e45b3b4d3f18c82b471ccc35a6fa81c8ab687cb174d55bc2956ee32992604"
+    }
+  },
+  "scoring": {
+    "manual_nll": 3.5547194796137305,
+    "hf_nll": 3.5547196865081787,
+    "padding_invariance": "pass",
+    "lambada_greedy_probe": "pass",
+    "blimp_logprob_probe": "pass",
+    "scoring_diagnostics": {
+      "tolerance_nats_per_token": 0.0005,
+      "same_logits_legacy_vs_float64": 0.0001385290328044362,
+      "repeated_forward": 0.0,
+      "hf_model_loss": 2.0689444824029124e-07,
+      "padding_invariance_0": 8.247994087837838e-07,
+      "padding_invariance_1": 1.0770909926470588e-06,
+      "blimp_0": 1.6939734971780733e-06,
+      "blimp_1": 3.811617074492543e-06
+    },
+    "validator_version": "1.0.1"
+  },
+  "comparisons": {
+    "H_none": {
+      "primary": 0.0,
+      "blimp": 0.0,
+      "lambada": 0.0
+    },
+    "A_none": {
+      "primary": 0.0,
+      "blimp": 0.0,
+      "lambada": 0.0
+    },
+    "B_none": {
+      "primary": 0.0,
+      "blimp": 0.0,
+      "lambada": 0.0
+    },
+    "A_A_damaged": {
+      "primary": 0.0,
+      "blimp": 0.0,
+      "lambada": 0.0
+    },
+    "B_B_dgr": {
+      "primary": 0.0,
+      "blimp": 0.0,
+      "lambada": 0.0
+    }
+  },
+  "prefix_sensitivity_32_rows": {
+    "H_none": {
+      "EOS": 3.8466198778292573,
+      "BOS": 3.8466198778292573
+    },
+    "A_none": {
+      "EOS": 4.164932333173761,
+      "BOS": 4.164932333173761
+    },
+    "A_A_damaged": {
+      "EOS": 4.048150750962574,
+      "BOS": 4.048150750962574
+    }
+  },
+  "status": "passed"
+}

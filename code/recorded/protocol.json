@@ -1,0 +1,14 @@
+{
+  "title": "Sparse Functional Recovery in Language Models Following Targeted Activation Ablation",
+  "status": "post_hoc_followup_after_inspection_of_original_results_not_preregistered",
+  "seed_blocks": [101,102,103,104,105],
+  "original_completed": {"gpt2":[101,102,103,104,105],"gemma":[101]},
+  "replication_missing": {"gemma":[102,103,104,105]},
+  "primary_original": "Mean within seed of mismatched minus matched DGR loss, A and B; original practical threshold 0.01 nats/token",
+  "frozen_training": {"calibration_examples":48,"train_examples":192,"steps":40,"batch":2,"lr":0.005,"eval_batch":2,"dtype":"FP32","prefix":"EOS","sparse_coordinates":92,"trainable_scalars":184},
+  "followups": {"exact_transfer":{"models":["gpt2","gemma"],"methods":["ordinary","DGR"],"no_additional_training":true},"severity":{"model":"gpt2","percent":[0.1,0.5,1,2,5],"scalars":184,"method":"ordinary"},"budgets":{"model":"gpt2","fraction":0.01,"scalars":[16,32,64,128,184,368,"dense"],"method":"ordinary"},"random_damage":{"model":"gpt2","fraction":0.01,"layer_counts":"matched","methods":["ordinary","random_support_0","random_support_1","random_support_2"]}},
+  "followup_evaluation":"WikiText fixed 256 test lines; BLiMP and LAMBADA full evaluation for replication only",
+  "inference":"paired seed-block mean; t confidence intervals, paired dz, exact two-sided sign-flip; secondary post hoc descriptive",
+  "replay_gate":{"first_rows_per_benchmark":8,"maximum_abs_row_nll_error_per_token":0.002,"exact_accuracy_decisions":true,"bos_sensitivity_primary_rows":32},
+  "ai_disclosure":"Substantial generative AI assistance in design, implementation and manuscript preparation; independent human validation pending."
+}
