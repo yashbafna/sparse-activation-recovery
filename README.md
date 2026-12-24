@@ -1,8 +1,6 @@
 # Shared Adaptation Sites and Damage-Dependent Recovery in Language Models
 
-Yash Bafna
-
-**Research manuscript:** [Shared Adaptation Sites and Damage-Dependent Recovery in Language Models](https://www.alphaxiv.org/abs/2612.shared-adaptation-damage-recovery) (2026, alphaXiv AI Track)
+**Research manuscript:** [Shared Adaptation Sites and Damage-Dependent Recovery](https://www.alphaxiv.org/abs/2612.shared-adaptation-damage-recovery) (2026, alphaXiv)
 
 This repository contains the experimental code and summary data for a study of frozen GPT-2 Small and Gemma 3 1B. We zeroed selected decoder block outputs at every token and trained 92 gains and 92 biases on surviving coordinates. Two comparisons separate the choice of coordinates from the state in which their values were fitted.
 
