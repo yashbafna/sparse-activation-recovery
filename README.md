@@ -2,6 +2,8 @@
 
 Yash Bafna
 
+**Research manuscript:** [Shared Adaptation Sites and Damage-Dependent Recovery in Language Models](https://www.alphaxiv.org/abs/2612.shared-adaptation-damage-recovery) (2026, alphaXiv AI Track)
+
 This repository contains the experimental code and summary data for a study of frozen GPT-2 Small and Gemma 3 1B. We zeroed selected decoder block outputs at every token and trained 92 gains and 92 biases on surviving coordinates. Two comparisons separate the choice of coordinates from the state in which their values were fitted.
 
 | Ordinary gradient selection on WikiText-2 | GPT-2 Small | Gemma 3 1B |
@@ -25,3 +27,7 @@ The [recorded implementation](code/recorded/) includes the original and follow-u
 ## Availability
 
 The [MIT license](LICENSE) covers the repository's original software and associated documentation. Third-party models and datasets have their own terms. This snapshot excludes raw archives and checkpoints. [Release checklist](RELEASE_CHECKLIST.md) tracks outstanding checks.
+
+### AI Assistance
+
+Generative AI tools assisted with manuscript preparation. The author takes responsibility for the experimental methodology, validation, interpretation of results, and final manuscript.
